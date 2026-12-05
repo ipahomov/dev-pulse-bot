@@ -1,8 +1,4 @@
 {
-  "https://dev.to/songrenshuo/stop-counting-n1-queries-by-eye-one-rule-finds-them-all-2n23": "2026-11-28T16:53:59.068793+00:00",
-  "https://dev.to/magnus_ferm/dev-news-digest-28-nov-2026-1800-1b3k": "2026-11-28T16:53:59.068793+00:00",
-  "https://www.baeldung.com/java-weekly-673": "2026-11-28T16:53:59.068793+00:00",
-  "https://simonwillison.net/2026/Nov/27/datasette-charts/": "2026-11-28T16:53:59.068793+00:00",
   "https://dev.to/vmodal_ai/kotlin-edge-ai-reducing-robot-inference-latency-2cd": "2026-11-29T16:56:51.046679+00:00",
   "https://dev.to/cynora/hybrid-search-in-postgres-vs-bm25-vectors-with-rrf-measured-on-300-scifact-queries-4cl": "2026-11-29T16:56:51.046679+00:00",
   "https://inside.java/2026/11/29/jvm-memory-debugging/": "2026-11-29T16:56:51.046679+00:00",
@@ -34,5 +30,10 @@
   "https://dev.to/binateai/stop-your-ai-agent-from-doing-things-twice-idempotency-keys-for-tool-calls-2mhd": "2026-12-04T22:31:44.442821+00:00",
   "https://dev.to/getmultio/ai-disagreement-is-bimodal-a-question-either-splits-the-panel-hard-or-not-at-all-3ggd": "2026-12-04T22:31:44.442821+00:00",
   "https://simonwillison.net/2026/Dec/4/november/": "2026-12-04T22:31:44.442821+00:00",
-  "https://openai.com/index/expanding-ai-access-california-government": "2026-12-04T22:31:44.442821+00:00"
+  "https://openai.com/index/expanding-ai-access-california-government": "2026-12-04T22:31:44.442821+00:00",
+  "https://dev.to/sumit0rn/how-to-build-more-projects-in-less-time-the-power-of-domain-compounding-3gf3": "2026-12-05T17:14:11.244716+00:00",
+  "https://dev.to/precisionaios/human-in-the-loop-ai-in-a-firm-who-when-what-and-three-hard-stops-788": "2026-12-05T17:14:11.244716+00:00",
+  "https://simonwillison.net/2026/Dec/5/lawrence-lessig/": "2026-12-05T17:14:11.244716+00:00",
+  "https://inside.java/newscast/118/": "2026-12-05T17:14:11.244716+00:00",
+  "https://simonwillison.net/2026/Dec/4/talk-python/": "2026-12-05T17:14:11.244716+00:00"
 }
