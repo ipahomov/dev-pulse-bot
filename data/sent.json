@@ -1,10 +1,4 @@
 {
-  "https://dev.to/grfdsasdvef/nats-jetstream-vs-apache-kafka-vs-apache-pulsar-latency-slas-throughput-multi-tenancy-coc": "2026-11-30T21:27:07.179414+00:00",
-  "https://dev.to/iam-tech/ollama-connection-refused-from-other-hosts-it-was-bound-to-127001-bm2": "2026-11-30T21:27:07.179414+00:00",
-  "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/": "2026-11-30T21:27:07.179414+00:00",
-  "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/": "2026-11-30T21:27:07.179414+00:00",
-  "https://www.infoq.com/news/2026/11/java-news-roundup-nov23-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Java": "2026-11-30T21:27:07.179414+00:00",
-  "https://www.technologyreview.com/2026/11/30/1150115/explain-ai-potential-threat-encryption/": "2026-11-30T21:27:07.179414+00:00",
   "https://dev.to/davequinta/i-rebuilt-a-lake-weekend-in-threejs-with-claude-code-heres-what-the-agents-missed-3ajk": "2026-12-02T05:48:04.201342+00:00",
   "https://dev.to/faraz_farhan_83ed23a154a2/ai-is-already-inside-the-hospital-the-doctor-is-just-catching-up-2he1": "2026-12-02T05:48:04.201342+00:00",
   "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/": "2026-12-02T05:48:04.201342+00:00",
@@ -36,5 +30,11 @@
   "https://dev.to/gabrielanhaia/chronos-3-takes-text-hints-for-2-of-what-opus-55-revisions-cost-opus-scored-higher-3ac2": "2026-12-06T17:10:50.666193+00:00",
   "https://www.baeldung.com/java-weekly-674": "2026-12-06T17:10:50.666193+00:00",
   "https://simonwillison.net/2026/Dec/5/datasette-agent/": "2026-12-06T17:10:50.666193+00:00",
-  "https://simonwillison.net/2026/Dec/5/datasette-llm/": "2026-12-06T17:10:50.666193+00:00"
+  "https://simonwillison.net/2026/Dec/5/datasette-llm/": "2026-12-06T17:10:50.666193+00:00",
+  "https://dev.to/franklinai/google-labs-pillowfort-combines-conversational-editing-with-a-live-game-canvas-3hmi": "2026-12-07T21:54:37.641081+00:00",
+  "https://dev.to/grfdsasdvef/continuedev-vs-cursor-open-source-local-privacy-vs-proprietary-indexing-42k6": "2026-12-07T21:54:37.641081+00:00",
+  "https://simonwillison.net/2026/Dec/7/transcribe-2/": "2026-12-07T21:54:37.641081+00:00",
+  "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/": "2026-12-07T21:54:37.641081+00:00",
+  "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/": "2026-12-07T21:54:37.641081+00:00",
+  "https://www.infoq.com/news/2026/12/jep-546-jdk-28/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Java": "2026-12-07T21:54:37.641081+00:00"
 }
