@@ -1,10 +1,4 @@
 {
-  "https://dev.to/davequinta/i-rebuilt-a-lake-weekend-in-threejs-with-claude-code-heres-what-the-agents-missed-3ajk": "2026-12-02T05:48:04.201342+00:00",
-  "https://dev.to/faraz_farhan_83ed23a154a2/ai-is-already-inside-the-hospital-the-doctor-is-just-catching-up-2he1": "2026-12-02T05:48:04.201342+00:00",
-  "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/": "2026-12-02T05:48:04.201342+00:00",
-  "https://simonwillison.net/2026/Dec/1/datasette-2/": "2026-12-02T05:48:04.201342+00:00",
-  "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/": "2026-12-02T05:48:04.201342+00:00",
-  "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/": "2026-12-02T05:48:04.201342+00:00",
   "https://dev.to/mike_8cac42e2421ce4849e51/my-own-security-scanner-caught-a-supabase-service-role-key-in-my-own-repo-3o5e": "2026-12-03T10:15:47.992519+00:00",
   "https://dev.to/toai/preventing-redis-cache-stampedes-a-practical-guide-to-ttl-jitter-and-load-simulation-14gn": "2026-12-03T10:15:47.992519+00:00",
   "https://simonwillison.net/2026/Dec/3/matthew-prince/": "2026-12-03T10:15:47.992519+00:00",
@@ -42,5 +36,11 @@
   "https://simonwillison.net/2026/Dec/8/anthropic/": "2026-12-08T20:28:15.033760+00:00",
   "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/": "2026-12-08T20:28:15.033760+00:00",
   "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/": "2026-12-08T20:28:15.033760+00:00",
-  "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/": "2026-12-08T20:28:15.033760+00:00"
+  "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/": "2026-12-08T20:28:15.033760+00:00",
+  "https://dev.to/mrdapperx/ai-email-tests-need-a-tiny-lease-contract-21j3": "2026-12-09T23:28:04.784373+00:00",
+  "https://dev.to/atlaszmain/catch-breaking-mcp-tool-changes-and-token-regressions-in-prs-zero-dependency-diff-cli-4olk": "2026-12-09T23:28:04.784373+00:00",
+  "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/": "2026-12-09T23:28:04.784373+00:00",
+  "https://openai.com/index/violence-interventions-in-chatgpt": "2026-12-09T23:28:04.784373+00:00",
+  "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/": "2026-12-09T23:28:04.784373+00:00",
+  "https://openai.com/index/mazda-openai-automotive-design-astra": "2026-12-09T23:28:04.784373+00:00"
 }
