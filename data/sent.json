@@ -1,10 +1,4 @@
 {
-  "https://dev.to/mike_8cac42e2421ce4849e51/my-own-security-scanner-caught-a-supabase-service-role-key-in-my-own-repo-3o5e": "2026-12-03T10:15:47.992519+00:00",
-  "https://dev.to/toai/preventing-redis-cache-stampedes-a-practical-guide-to-ttl-jitter-and-load-simulation-14gn": "2026-12-03T10:15:47.992519+00:00",
-  "https://simonwillison.net/2026/Dec/3/matthew-prince/": "2026-12-03T10:15:47.992519+00:00",
-  "https://simonwillison.net/2026/Dec/2/datasette-charts/": "2026-12-03T10:15:47.992519+00:00",
-  "https://openai.com/index/the-demand-for-frontier-intelligence": "2026-12-03T10:15:47.992519+00:00",
-  "https://openai.com/business/customer-stories/leave-a-nest": "2026-12-03T10:15:47.992519+00:00",
   "https://dev.to/ruslan_manov/when-neither-partner-needs-a-master-36bh": "2026-12-04T08:44:06.440423+00:00",
   "https://dev.to/ruslan_manov/the-second-mind-in-the-room-4dd5": "2026-12-04T08:44:06.440423+00:00",
   "https://inside.java/2026/12/04/jep548-target-jdk28/": "2026-12-04T08:44:06.440423+00:00",
@@ -42,5 +36,11 @@
   "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/": "2026-12-09T23:28:04.784373+00:00",
   "https://openai.com/index/violence-interventions-in-chatgpt": "2026-12-09T23:28:04.784373+00:00",
   "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/": "2026-12-09T23:28:04.784373+00:00",
-  "https://openai.com/index/mazda-openai-automotive-design-astra": "2026-12-09T23:28:04.784373+00:00"
+  "https://openai.com/index/mazda-openai-automotive-design-astra": "2026-12-09T23:28:04.784373+00:00",
+  "https://dev.to/yang_goufang_23c7ba674984/ai-zhou-bao-2026-12-04-to-2026-12-11-kai-fang-quan-zhong-mo-xing-dai-lai-de-cheng-ben-yu-zi-an-zhang-1cc5": "2026-12-11T01:33:58.486292+00:00",
+  "https://dev.to/thasha/part-4-a-tool-is-an-api-contract-the-model-reads-24b9": "2026-12-11T01:33:58.486292+00:00",
+  "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/": "2026-12-11T01:33:58.486292+00:00",
+  "https://simonwillison.net/2026/Dec/10/sqlite-utils/": "2026-12-11T01:33:58.486292+00:00",
+  "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/": "2026-12-11T01:33:58.486292+00:00",
+  "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/": "2026-12-11T01:33:58.486292+00:00"
 }
