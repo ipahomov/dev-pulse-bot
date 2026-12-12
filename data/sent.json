@@ -1,14 +1,4 @@
 {
-  "https://dev.to/ruslan_manov/when-neither-partner-needs-a-master-36bh": "2026-12-04T08:44:06.440423+00:00",
-  "https://dev.to/ruslan_manov/the-second-mind-in-the-room-4dd5": "2026-12-04T08:44:06.440423+00:00",
-  "https://inside.java/2026/12/04/jep548-target-jdk28/": "2026-12-04T08:44:06.440423+00:00",
-  "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/": "2026-12-04T08:44:06.440423+00:00",
-  "https://simonwillison.net/2026/Dec/3/datasette-graphql/": "2026-12-04T08:44:06.440423+00:00",
-  "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/": "2026-12-04T08:44:06.440423+00:00",
-  "https://dev.to/binateai/stop-your-ai-agent-from-doing-things-twice-idempotency-keys-for-tool-calls-2mhd": "2026-12-04T22:31:44.442821+00:00",
-  "https://dev.to/getmultio/ai-disagreement-is-bimodal-a-question-either-splits-the-panel-hard-or-not-at-all-3ggd": "2026-12-04T22:31:44.442821+00:00",
-  "https://simonwillison.net/2026/Dec/4/november/": "2026-12-04T22:31:44.442821+00:00",
-  "https://openai.com/index/expanding-ai-access-california-government": "2026-12-04T22:31:44.442821+00:00",
   "https://dev.to/sumit0rn/how-to-build-more-projects-in-less-time-the-power-of-domain-compounding-3gf3": "2026-12-05T17:14:11.244716+00:00",
   "https://dev.to/precisionaios/human-in-the-loop-ai-in-a-firm-who-when-what-and-three-hard-stops-788": "2026-12-05T17:14:11.244716+00:00",
   "https://simonwillison.net/2026/Dec/5/lawrence-lessig/": "2026-12-05T17:14:11.244716+00:00",
@@ -42,5 +32,11 @@
   "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/": "2026-12-11T01:33:58.486292+00:00",
   "https://simonwillison.net/2026/Dec/10/sqlite-utils/": "2026-12-11T01:33:58.486292+00:00",
   "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/": "2026-12-11T01:33:58.486292+00:00",
-  "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/": "2026-12-11T01:33:58.486292+00:00"
+  "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/": "2026-12-11T01:33:58.486292+00:00",
+  "https://dev.to/octopres/how-a-press-network-uses-ai-and-automation-to-publish-across-40-outlets-blogs-k4n": "2026-12-12T01:31:36.487176+00:00",
+  "https://dev.to/onedigitalagency/the-five-essential-prompts-for-an-seo-ready-ai-content-brief-8e0": "2026-12-12T01:31:36.487176+00:00",
+  "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/": "2026-12-12T01:31:36.487176+00:00",
+  "https://simonwillison.net/2026/Dec/11/gpt-63-astra/": "2026-12-12T01:31:36.487176+00:00",
+  "https://openai.com/index/introducing-gpt-6-3-astra": "2026-12-12T01:31:36.487176+00:00",
+  "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/": "2026-12-12T01:31:36.487176+00:00"
 }
