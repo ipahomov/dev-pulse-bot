@@ -1,10 +1,4 @@
 {
-  "https://dev.to/yang_goufang_23c7ba674984/ai-zhou-bao-2026-12-04-to-2026-12-11-kai-fang-quan-zhong-mo-xing-dai-lai-de-cheng-ben-yu-zi-an-zhang-1cc5": "2026-12-11T01:33:58.486292+00:00",
-  "https://dev.to/thasha/part-4-a-tool-is-an-api-contract-the-model-reads-24b9": "2026-12-11T01:33:58.486292+00:00",
-  "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/": "2026-12-11T01:33:58.486292+00:00",
-  "https://simonwillison.net/2026/Dec/10/sqlite-utils/": "2026-12-11T01:33:58.486292+00:00",
-  "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/": "2026-12-11T01:33:58.486292+00:00",
-  "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/": "2026-12-11T01:33:58.486292+00:00",
   "https://dev.to/octopres/how-a-press-network-uses-ai-and-automation-to-publish-across-40-outlets-blogs-k4n": "2026-12-12T01:31:36.487176+00:00",
   "https://dev.to/onedigitalagency/the-five-essential-prompts-for-an-seo-ready-ai-content-brief-8e0": "2026-12-12T01:31:36.487176+00:00",
   "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/": "2026-12-12T01:31:36.487176+00:00",
@@ -45,5 +39,10 @@
   "https://openai.com/index/global-post-election-report": "2026-12-17T19:44:57.277414+00:00",
   "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/": "2026-12-17T19:44:57.277414+00:00",
   "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/": "2026-12-17T19:44:57.277414+00:00",
-  "https://www.computer.org/csdl/magazine/mi/2026/05/11551311/2h32dcbQpMI": "2026-12-17T19:44:57.277414+00:00"
+  "https://www.computer.org/csdl/magazine/mi/2026/05/11551311/2h32dcbQpMI": "2026-12-17T19:44:57.277414+00:00",
+  "https://dev.to/eivindkjosbakken/how-to-efficiently-prompt-claude-code-15i7": "2026-12-18T15:01:22.238570+00:00",
+  "https://dev.to/joho_todai/stop-asking-coworkers-to-verify-long-ai-drafts-a-claude-output-debate-grows-on-hacker-news-48mk": "2026-12-18T15:01:22.238570+00:00",
+  "https://www.infoq.com/articles/large-json-payloads-async-fan-out-gc-spikes/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Java": "2026-12-18T15:01:22.238570+00:00",
+  "https://simonwillison.net/2026/Dec/18/hang-xu/": "2026-12-18T15:01:22.238570+00:00",
+  "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/": "2026-12-18T15:01:22.238570+00:00"
 }
