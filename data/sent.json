@@ -1,16 +1,4 @@
 {
-  "https://dev.to/vitalets/recording-human-like-demo-videos-with-playwright-238h": "2026-12-16T18:57:03.338548+00:00",
-  "https://dev.to/kym_feltus_3c5fe73f01b0f1/why-vector-memory-isnt-enough-for-coding-agents-and-how-to-add-deterministic-release-gates-4b96": "2026-12-16T18:57:03.338548+00:00",
-  "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/": "2026-12-16T18:57:03.338548+00:00",
-  "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/": "2026-12-16T18:57:03.338548+00:00",
-  "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/": "2026-12-16T18:57:03.338548+00:00",
-  "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/": "2026-12-16T18:57:03.338548+00:00",
-  "https://dev.to/dukeonai/rex-answering-a-waiting-terminal-job-from-my-iphone-and-the-one-catch-oa2": "2026-12-17T15:06:31.502265+00:00",
-  "https://dev.to/anjli_jain/pope-leo-wants-ai-to-answer-to-someone-anjli-jain-on-accountable-ai-1go6": "2026-12-17T15:06:31.502265+00:00",
-  "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/": "2026-12-17T15:06:31.502265+00:00",
-  "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/": "2026-12-17T15:06:31.502265+00:00",
-  "https://openai.com/business/customer-stories/perfectted": "2026-12-17T15:06:31.502265+00:00",
-  "https://inside.java/podcast/78/": "2026-12-17T15:06:31.502265+00:00",
   "https://dev.to/zwannfrederick/building-an-open-source-llm-inference-engine-on-a-laptop-with-4-gb-of-vram-4fbn": "2026-12-17T19:44:57.277414+00:00",
   "https://dev.to/codejs_8314/a-billing-filter-is-an-enumeration-not-a-ledger-census-b3e": "2026-12-17T19:44:57.277414+00:00",
   "https://openai.com/index/global-post-election-report": "2026-12-17T19:44:57.277414+00:00",
@@ -62,5 +50,11 @@
   "https://dev.to/tech4genz0/ai-prompts-for-studying-35-that-actually-work-7g": "2026-12-23T15:49:11.728655+00:00",
   "https://simonwillison.net/2026/Dec/23/boris-cherny/": "2026-12-23T15:49:11.728655+00:00",
   "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/": "2026-12-23T15:49:11.728655+00:00",
-  "https://openai.com/index/chatgpt-financial-services-updates": "2026-12-23T15:49:11.728655+00:00"
+  "https://openai.com/index/chatgpt-financial-services-updates": "2026-12-23T15:49:11.728655+00:00",
+  "https://dev.to/tej_pandya_a973bc2256ba93/write-a-permission-table-for-your-ai-agent-in-30-lines-of-yaml-1ao6": "2026-12-24T15:42:48.192289+00:00",
+  "https://dev.to/wildbots/a-phishing-tracker-gtld-trust-index-put-google-on-its-phishing-list-yes-that-google-4f2m": "2026-12-24T15:42:48.192289+00:00",
+  "https://www.baeldung.com/quarkus-4-news": "2026-12-24T15:42:48.192289+00:00",
+  "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/": "2026-12-24T15:42:48.192289+00:00",
+  "https://simonwillison.net/2026/Dec/23/datasette-edit/": "2026-12-24T15:42:48.192289+00:00",
+  "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/": "2026-12-24T15:42:48.192289+00:00"
 }
