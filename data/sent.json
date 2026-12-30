@@ -1,9 +1,4 @@
 {
-  "https://dev.to/thepapernews/we-opened-a-free-no-auth-mcp-server-for-11800-news-outlets-1951": "2026-12-23T15:49:11.728655+00:00",
-  "https://dev.to/tech4genz0/ai-prompts-for-studying-35-that-actually-work-7g": "2026-12-23T15:49:11.728655+00:00",
-  "https://simonwillison.net/2026/Dec/23/boris-cherny/": "2026-12-23T15:49:11.728655+00:00",
-  "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/": "2026-12-23T15:49:11.728655+00:00",
-  "https://openai.com/index/chatgpt-financial-services-updates": "2026-12-23T15:49:11.728655+00:00",
   "https://dev.to/tej_pandya_a973bc2256ba93/write-a-permission-table-for-your-ai-agent-in-30-lines-of-yaml-1ao6": "2026-12-24T15:42:48.192289+00:00",
   "https://dev.to/wildbots/a-phishing-tracker-gtld-trust-index-put-google-on-its-phishing-list-yes-that-google-4f2m": "2026-12-24T15:42:48.192289+00:00",
   "https://www.baeldung.com/quarkus-4-news": "2026-12-24T15:42:48.192289+00:00",
@@ -35,5 +30,11 @@
   "https://www.infoq.com/podcasts/java-trends-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Java": "2026-12-28T19:01:44.393060+00:00",
   "https://dev.to/giorgallidis/give-your-ai-agent-a-crm-it-can-sign-up-for-by-itself-mcp-no-browser-step-3k6o": "2026-12-29T16:32:49.055718+00:00",
   "https://dev.to/meltflex/an-llm-judge-gave-us-48-votes-but-we-only-had-four-rooms-4jcn": "2026-12-29T16:32:49.055718+00:00",
-  "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Java": "2026-12-29T16:32:49.055718+00:00"
+  "https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Java": "2026-12-29T16:32:49.055718+00:00",
+  "https://dev.to/joie_84/how-i-built-a-zero-crash-n8n-lead-triage-pipeline-with-0-llm-cost-on-spam-bots-kk8": "2026-12-30T16:06:47.629327+00:00",
+  "https://dev.to/germey/build-an-ai-api-site-you-can-monetize-customer-key-onboarding-from-portal-to-first-call-4fjd": "2026-12-30T16:06:47.629327+00:00",
+  "https://www.infoq.com/news/2026/12/agoda-rsql-filter-state/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=Java": "2026-12-30T16:06:47.629327+00:00",
+  "https://simonwillison.net/2026/Dec/30/helen-toner/": "2026-12-30T16:06:47.629327+00:00",
+  "https://en.wikipedia.org/wiki/List_of_mathematical_discoveries_made_with_artificial_intelligence": "2026-12-30T16:06:47.629327+00:00",
+  "https://simonwillison.net/2026/Dec/30/jarvis/": "2026-12-30T16:06:47.629327+00:00"
 }
